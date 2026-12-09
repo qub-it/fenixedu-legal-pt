@@ -106,7 +106,7 @@ public class MobilidadeInternacionalService extends RaidesService {
         if (mobility.getDegreeBased()) {
             bean.setCurso(mobility.getDegree().getMinistryCode());
             bean.setRamo(mobility.getBranchCourseGroup() != null ? BranchMappingType.readMapping(report)
-                    .translate(mobility.getBranchCourseGroup()) : Raides.Ramo.TRONCO_COMUM);
+                    .translate(mobility.getBranchCourseGroup()) : Raides.Ramo.PERCURSO_GERAL);
             bean.setAreaCientifica(null);
             bean.setNivelCursoDestino(null);
             bean.setOutroNivelCursoDestino(null);

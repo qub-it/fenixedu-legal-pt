@@ -184,7 +184,7 @@ public class RaidesService {
             final LegalMapping branchMapping = BranchMappingType.readMapping(report);
 
             bean.setRamo(
-                    branchMapping.isKeyDefined(rootCourseGroup) ? branchMapping.translate(rootCourseGroup) : Ramo.TRONCO_COMUM);
+                    branchMapping.isKeyDefined(rootCourseGroup) ? branchMapping.translate(rootCourseGroup) : Ramo.PERCURSO_GERAL);
         }
     }
 

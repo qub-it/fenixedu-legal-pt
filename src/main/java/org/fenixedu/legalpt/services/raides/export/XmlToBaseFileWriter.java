@@ -219,7 +219,7 @@ public class XmlToBaseFileWriter {
         if (!Strings.isNullOrEmpty(tblDiplomado.getRamo())) {
             diploma.setRamo(tblDiplomado.getRamo());
         } else {
-            diploma.setRamo(Raides.Ramo.TRONCO_COMUM);
+            diploma.setRamo(Raides.Ramo.PERCURSO_GERAL);
         }
 
         diploma.setTipoMobilidadeCredito(longValueOf(tblDiplomado.getTipoMobilidadeCredito()));
@@ -236,7 +236,7 @@ public class XmlToBaseFileWriter {
         if (!Strings.isNullOrEmpty(tblInscrito.getRamo())) {
             inscricao.setRamo(tblInscrito.getRamo());
         } else {
-            inscricao.setRamo(Raides.Ramo.TRONCO_COMUM);
+            inscricao.setRamo(Raides.Ramo.PERCURSO_GERAL);
         }
 
         inscricao.setAnoLetivo(tblInscrito.getAnoLectivo());

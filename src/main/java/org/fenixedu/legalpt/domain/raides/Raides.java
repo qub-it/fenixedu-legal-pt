@@ -159,7 +159,7 @@ public class Raides {
     }
 
     public static class Ramo {
-        public static final String TRONCO_COMUM = "1000017";
+        public static final String PERCURSO_GERAL = "1100007";
         public static final String OUTRO = "0000000";
     }
 
